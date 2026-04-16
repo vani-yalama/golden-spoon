@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #111;
+  color: white;
+}
+
+/* HOME */
+.home {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1600") center/cover no-repeat;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.5);
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 50px;
+  color: gold;
+}
+
+/* HEADER */
+.header {
+  background: black;
+  padding: 15px;
+}
+
+/* MENU */
+.menu {
+  padding: 20px;
+  background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600") center/cover no-repeat;
+}
+
+.category h3 {
+  color: gold;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* CARD */
+.card {
+  background: rgba(0,0,0,0.85);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.price {
+  color: gold;
+}
+
+/* BUTTON */
+button {
+  padding: 6px 12px;
+  background: gold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* CART BUTTON */
+.cart-badge {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: gold;
+  color: black;
+  padding: 12px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* OVERLAY */
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: none;
+}
+
+/* CART PANEL */
+.cart-panel {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: black;
+  padding: 20px;
+  width: 300px;
+  border-radius: 10px;
+  display: none;
+  z-index: 1000;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

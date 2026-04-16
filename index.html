@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Spoon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME / HERO -->
+<section class="home">
+  <div class="overlay">
+    <h1 class="logo">🍽️ GOLDEN SPOON</h1>
+    <p>Traditional Taste • Modern Dining</p>
+  </div>
+</section>
+
+<!-- HEADER -->
+<header class="header">
+  <h2>🍽️ Golden Spoon</h2>
+</header>
+
+<!-- TABS -->
+<nav class="tabs">
+  <a href="#starters">Starters</a>
+  <a href="#appetizers">Appetizers</a>
+  <a href="#maincourse">Main Course</a>
+  <a href="#desserts">Desserts</a>
+</nav>
+
+<!-- MENU -->
+<section class="menu">
+
+  <div class="category" id="starters">
+    <h3>🥗 Starters</h3>
+    <div class="grid" id="startersList"></div>
+  </div>
+
+  <div class="category" id="appetizers">
+    <h3>🍢 Appetizers</h3>
+    <div class="grid" id="appetizersList"></div>
+  </div>
+
+  <div class="category" id="maincourse">
+    <h3>🍛 Main Course</h3>
+    <div class="grid" id="maincourseList"></div>
+  </div>
+
+  <div class="category" id="desserts">
+    <h3>🍨 Desserts</h3>
+    <div class="grid" id="dessertsList"></div>
+  </div>
+
+</section>
+
+<!-- FLOATING CART BUTTON -->
+<div class="cart-badge" onclick="toggleCart()">
+  🛒 Go to Cart (<span id="count">0</span>) | ₹<span id="total">0</span>
+</div>
+
+<!-- OVERLAY -->
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+<!-- CART MODAL -->
+<div class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <span onclick="toggleCart()">❌</span>
+  </div>
+
+  <div id="cartItems"></div>
+
+  <h3>Total: ₹<span id="finalTotal">0</span></h3>
+
+  <input type="number" id="tableNo" placeholder="Enter Table Number">
+
+  <button class="order-btn" onclick="placeOrder()">Place Order</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
